@@ -1,0 +1,10 @@
+{
+  "name": "react-production-component-stack-cost",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "production": "NODE_ENV=production node stacks.js",
+    "development": "NODE_ENV=development node stacks.js"
+  },
+  "dependencies": { "react": "19.3.1", "react-dom": "19.3.1" }
+}
