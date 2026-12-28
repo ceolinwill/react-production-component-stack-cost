@@ -32,3 +32,5 @@ Production is no slower than development.
 ## Environment
 
 React and React DOM 19.3.1, and the same on 19.3.0-canary-0572957b-20261221. Node.js 24.22.0, macOS.
+
+Reported in https://github.com/react/react/issues/38981
